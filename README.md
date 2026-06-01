@@ -1,6 +1,6 @@
-# BINUH Human Rights — Sexual Violence Dashboard
+# BINUH Human Rights — Dashboard
 
-Public Q1 2026 dashboard for sexual violence incidents documented by the Human Rights Section, UN Integrated Office in Haiti (BINUH).
+Public Q1 2026 dashboard on Human Rights violation incidents documented by the Human Rights Section, UN Integrated Office in Haiti (BINUH).
 
 **Built for [GitHub Pages](https://pages.github.com/)** — static HTML/CSS/JS only, no server or build step on deploy.
 
